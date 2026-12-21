@@ -1,27 +1,27 @@
 {
-  "last_updated": "2026-12-18T18:08:09.636770+02:00",
+  "last_updated": "2026-12-21T18:08:12.096176+02:00",
   "current_rates": {
-    "date": "2026-12-18",
+    "date": "2026-12-21",
     "rates": {
       "USD": {
-        "buy": 22.013607142857143,
-        "sell": 22.063607142857148,
-        "mid": 22.038607142857146
+        "buy": 22.171750000000003,
+        "sell": 22.221750000000004,
+        "mid": 22.19675
       },
       "GBP": {
-        "buy": 28.181819864285714,
-        "sell": 28.252448946428576,
-        "mid": 28.217134405357143
+        "buy": 28.342148025000004,
+        "sell": 28.423840425,
+        "mid": 28.382994225000004
       },
       "EUR": {
-        "buy": 23.53474739642857,
-        "sell": 23.592615117857147,
-        "mid": 23.56368125714286
+        "buy": 23.741509900000004,
+        "sell": 23.797272075000002,
+        "mid": 23.769390987500003
       },
       "ZAR": {
-        "buy": 1.2411611859777487,
-        "sell": 1.2443591212435436,
-        "mid": 1.242760153610646
+        "buy": 1.2489719468228935,
+        "sell": 1.2530449639679264,
+        "mid": 1.25100845539541
       }
     }
   },
@@ -2178,31 +2178,13 @@
       "period_type": "monthly"
     },
     {
-      "date": "2025-12-17",
-      "USD": 23.075,
-      "GBP": 30.766,
-      "EUR": 26.953,
-      "ZAR": 1.362,
+      "date": "2025-12-19",
+      "USD": 23.033,
+      "GBP": 30.725,
+      "EUR": 26.913,
+      "ZAR": 1.361,
       "normalized": false,
       "period_type": "monthly"
-    },
-    {
-      "date": "2025-12-18",
-      "USD": 22.859,
-      "GBP": 30.634,
-      "EUR": 26.793,
-      "ZAR": 1.362,
-      "normalized": false,
-      "period_type": "daily"
-    },
-    {
-      "date": "2025-12-19",
-      "USD": 22.654,
-      "GBP": 30.274,
-      "EUR": 26.519,
-      "ZAR": 1.349,
-      "normalized": false,
-      "period_type": "daily"
     },
     {
       "date": "2025-12-22",
@@ -4417,40 +4399,49 @@
       "ZAR": 1.243,
       "normalized": false,
       "period_type": "daily"
+    },
+    {
+      "date": "2026-12-21",
+      "USD": 22.197,
+      "GBP": 28.383,
+      "EUR": 23.769,
+      "ZAR": 1.251,
+      "normalized": false,
+      "period_type": "daily"
     }
   ],
   "trends": {
     "USD": {
-      "change": 0.123,
-      "change_percent": -0.56,
+      "change": 0.158,
+      "change_percent": -0.72,
       "direction": "down"
     },
     "GBP": {
-      "change": 0.304,
-      "change_percent": -1.09,
+      "change": 0.166,
+      "change_percent": -0.59,
       "direction": "down"
     },
     "EUR": {
-      "change": 0.116,
-      "change_percent": -0.49,
+      "change": 0.205,
+      "change_percent": -0.87,
       "direction": "down"
     },
     "ZAR": {
       "change": 0.008,
-      "change_percent": -0.65,
+      "change_percent": -0.64,
       "direction": "down"
     }
   },
   "metadata": {
-    "total_records": 5197,
-    "historical_data_points": 488,
-    "daily_data_points": 248,
+    "total_records": 5198,
+    "historical_data_points": 487,
+    "daily_data_points": 247,
     "monthly_data_points": 240,
     "date_range": {
       "from": "2006-01-12",
-      "to": "2026-12-18"
+      "to": "2026-12-21"
     },
-    "daily_data_cutoff": "2025-12-18",
+    "daily_data_cutoff": "2025-12-21",
     "currencies": [
       "USD",
       "GBP",
