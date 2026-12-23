@@ -756,22 +756,22 @@ files = [
 
 [[package]]
 name = "commitizen"
-version = "4.18.0"
+version = "4.21.1"
 description = "Python commitizen client tool"
 optional = false
-python-versions = "<4.0,>=3.10"
+python-versions = "<4.0,>=3.11"
 groups = ["dev"]
 files = [
-    {file = "commitizen-4.18.0-py3-none-any.whl", hash = "sha256:3e11153209a9d9e05fd6b21761099ad22e131a5410f5b89b847d83baa1909661"},
-    {file = "commitizen-4.18.0.tar.gz", hash = "sha256:9fab436e99420c97ee020bfeea17fe29903fb320a9cdd6e30c2c63bfbac4cb3b"},
+    {file = "commitizen-4.21.1-py3-none-any.whl", hash = "sha256:cbf92d045a5f0bb1693bb6a00fc0d620ffba4674f52f0171708c0b93f050f5c2"},
+    {file = "commitizen-4.21.1.tar.gz", hash = "sha256:13d96141f10ea4f011c3883a44f0cfc25076a7e0afe3ba0a2f4a110635f85c8d"},
 ]
 
 [package.dependencies]
-argcomplete = ">=1.12.1,<3.8"
+argcomplete = ">=1.12.1,<3.10"
 charset-normalizer = ">=2.1.0,<4"
 colorama = ">=0.4.1,<1.0"
 decli = ">=0.6.0,<1.0"
-deprecated = ">=1.2.13,<2"
+deprecated = ">=1.2.13,<4"
 jinja2 = ">=2.10.3"
 packaging = ">=26"
 prompt-toolkit = "!=3.0.52"
